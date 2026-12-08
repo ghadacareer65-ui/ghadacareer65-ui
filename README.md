@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 هلا، أنا غادة التويجري 
 
-<!--
-**ghadacareer65-ui/ghadacareer65-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 متدربة في جمعية كفاءات | مهتمة بالبرمجة
 
-Here are some ideas to get you started:
+أحب البرمجة وأستمتع بتحويل الأفكار لمشاريع حقيقية، وأسعى دائمًا لتطوير مهاراتي وتجربة أشياء جديدة.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ✨ اهتماماتي
+- 💡 تعلّم التقنيات الجديدة
+- 🎨 تصميم الواجهات
+- 🤖 الأتمتة وتسهيل الأعمال
+
+## 🌱 هدفي
+أبني مشاريع مفيدة وأكوّن خبرة عملية من خلال التدريب والمشاريع الشخصية.
