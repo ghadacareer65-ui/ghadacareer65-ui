@@ -23,3 +23,6 @@
 ## 📈 نشاطي البرمجي
 
 ![رسم النشاط](https://ghchart.rshah.org/ghadacareer65-ui)
+## 🕒 آخر نشاطاتي
+<!-- ACTIVITY:START -->
+<!-- ACTIVITY:END -->
