@@ -25,4 +25,8 @@
 ![رسم النشاط](https://ghchart.rshah.org/ghadacareer65-ui)
 ## 🕒 آخر نشاطاتي
 <!-- ACTIVITY:START -->
+- 📁 [UniTour](https://github.com/ghadacareer65-ui/UniTour) - آخر تحديث: 2026-11-03
+- 📁 [kafaat-platform](https://github.com/ghadacareer65-ui/kafaat-platform) - آخر تحديث: 2026-10-26
+- 📁 [GhadaFlow_Laravel_Portfolio](https://github.com/ghadacareer65-ui/GhadaFlow_Laravel_Portfolio) - آخر تحديث: 2026-08-15
+- 📁 [AI_agent_mvp](https://github.com/ghadacareer65-ui/AI_agent_mvp) - آخر تحديث: 2026-08-11
 <!-- ACTIVITY:END -->
